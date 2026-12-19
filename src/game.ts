@@ -74,6 +74,15 @@ export const TASK_POOL: TaskDef[] = [
   { title: "Verify the embedding service after reboot", capability: "local", sensitivity: 2, points: 90 },
   { title: "Compare insurance bundle quotes", capability: "web", sensitivity: 2, points: 100 },
   { title: "Post the Relay Wrapped card", capability: "creative", sensitivity: 3, points: 80, needsApproval: true },
+  // Dots' design pass (Dec 18, 2026)
+  { title: "The one-line request with seven requirements", capability: "code", sensitivity: 3, points: 90 },
+  { title: "Find the source, not the screenshot of the source", capability: "web", sensitivity: 3, points: 80 },
+  { title: "Make it punchier (but keep every word)", capability: "creative", sensitivity: 3, points: 70 },
+  { title: "The green build that forgot dark mode", capability: "review", sensitivity: 3, points: 90 },
+  { title: "The file is on a computer that's definitely on", capability: "local", sensitivity: 2, points: 100 },
+  { title: "Delete 'Final', keep 'Final_Final_Actually'", capability: "kb", sensitivity: 1, points: 110 },
+  { title: "Read eight messages to explain 'Yep'", capability: "gmail", sensitivity: 2, points: 90 },
+  { title: "The button that only hates thumbs", capability: "creative", sensitivity: 3, points: 80 },
 ];
 
 export interface GameTask extends TaskDef {

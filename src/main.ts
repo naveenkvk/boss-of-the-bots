@@ -83,9 +83,10 @@ function assign(agent: AgentDef) {
       st.busyUntil = elapsed + agent.speed;
       st.done++;
       st.quip = agent.quips[Math.floor(rng() * agent.quips.length)]!;
-      score += outcome.points; combo++; bestCombo = Math.max(bestCombo, combo);
+      const speedBonus = elapsed - task.spawnedAt <= 10 ? 10 : 0;
+      score += outcome.points + speedBonus; combo++; bestCombo = Math.max(bestCombo, combo);
       completed++; happiness = Math.min(100, happiness + 2);
-      addLog(`${agent.name} took “${task.title}” +${outcome.points}`, "good");
+      addLog(`${agent.name} took “${task.title}” +${outcome.points + speedBonus}${speedBonus ? " (fast route +10)" : ""}`, "good");
       beep(520 + Math.min(combo, 10) * 30);
       selectedId = queue[0]?.id ?? null;
       break;
